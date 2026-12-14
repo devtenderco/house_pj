@@ -1,0 +1,10 @@
+{
+  "name": "baan-klai-san",
+  "version": "1.0.0",
+  "private": true,
+  "description": "เว็บไซต์ค้นหาบ้าน บ้านใกล้ซาน",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  }
+}
